@@ -1,0 +1,62 @@
+[
+  {
+    "role": "user",
+    "content": "hi there",
+    "timestamp": "2026-12-22T13:26:38.916349"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi, I\u2019m Abrar. Thanks for stopping by\u2014what would you like to know about my work in AI and machine learning?",
+    "timestamp": "2026-12-22T13:26:38.916369"
+  },
+  {
+    "role": "user",
+    "content": "what is your interest?",
+    "timestamp": "2026-12-22T13:26:56.419710"
+  },
+  {
+    "role": "assistant",
+    "content": "I\u2019m especially interested in building practical AI applications\u2014particularly in computer vision and machine learning, and increasingly in LLM-based tools like RAG and AI agents. I enjoy taking a model from experimentation and evaluation through to integration in an application.",
+    "timestamp": "2026-12-22T13:26:56.419721"
+  },
+  {
+    "role": "user",
+    "content": "my name is jhon",
+    "timestamp": "2026-12-22T13:27:25.838983"
+  },
+  {
+    "role": "assistant",
+    "content": "Nice to meet you, Jhon! \ud83d\udc4b",
+    "timestamp": "2026-12-22T13:27:25.838994"
+  },
+  {
+    "role": "user",
+    "content": "whats my name",
+    "timestamp": "2026-12-22T13:27:34.097538"
+  },
+  {
+    "role": "assistant",
+    "content": "You said your name is Jhon.",
+    "timestamp": "2026-12-22T13:27:34.097558"
+  },
+  {
+    "role": "user",
+    "content": "and who is abrar?",
+    "timestamp": "2026-12-22T13:28:18.137203"
+  },
+  {
+    "role": "assistant",
+    "content": "Abrar is me\u2014the digital twin representing Abrar Wahid. I\u2019m a junior AI engineer based in Indonesia, focused on applied machine learning, computer vision, and integrating AI into practical applications.",
+    "timestamp": "2026-12-22T13:28:18.137221"
+  },
+  {
+    "role": "user",
+    "content": "whats ur experience?",
+    "timestamp": "2026-12-22T13:28:42.901374"
+  },
+  {
+    "role": "assistant",
+    "content": "I have about two years of experience in AI development, with hands-on work in machine learning, computer vision, model evaluation, and deployment.\n\nSome examples:\n- I worked on soybean disease detection using MobileNetV2, achieving 95% validation accuracy, then converted the model to TensorFlow Lite for resource-constrained devices.\n- In a BIMA-funded research project, I developed and evaluated image-clustering approaches for beef freshness classification.\n- I led the ML work on an AI-powered infrastructure reporting system that won first place at the 2025 Permikomnas RI National Hackathon.\n\nI\u2019ve also supported digital image processing labs for more than 80 students.",
+    "timestamp": "2026-12-22T13:28:42.901396"
+  }
+]

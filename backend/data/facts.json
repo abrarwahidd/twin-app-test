@@ -1,0 +1,21 @@
+{
+  "full_name": "Abrar Wahid",
+  "name": "Abrar",
+  "current_role": "Junior AI Engineer",
+  "location": "Indonesia",
+  "email": "abz@gmail.com",
+  "linkedin": "linkedin.com/in/abrarwahid",
+  "specialties": [
+    "Develop AI Models",
+    "Integrate AI Solutions",
+    "Evaluate AI Performance"
+  ],
+  "years_experience": 2,
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "Majalengka University",
+      "year": "2026"
+    }
+  ]
+}
