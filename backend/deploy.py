@@ -21,31 +21,35 @@ def main():
 
     # Use the official AWS Lambda Python 3.12 image
     # This ensures compatibility with Lambda's runtime environment
-    subprocess.run(
-        [
-            "docker",
-            "run",
-            "--rm",
-            "-v",
-            f"{os.getcwd()}:/var/task",
-            "--platform",
-            "linux/amd64",  # Force x86_64 architecture
-            "--entrypoint",
-            "",  # Override the default entrypoint
-            "public.ecr.aws/lambda/python:3.12",
-            "/bin/sh",
-            "-c",
-            "pip install --target /var/task/lambda-package -r /var/task/requirements.txt --platform manylinux2014_x86_64 --only-binary=:all: --upgrade",
-        ],
-        check=True,
-    )
+    docker_cmd = [
+        "docker",
+        "run",
+        "--rm",
+    ]
+    if hasattr(os, "getuid"):
+        docker_cmd += ["--user", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp"]
+
+    docker_cmd += [
+        "-v",
+        f"{os.getcwd()}:/var/task",
+        "--platform",
+        "linux/amd64",  # Force x86_64 architecture
+        "--entrypoint",
+        "",  # Override the default entrypoint
+        "public.ecr.aws/lambda/python:3.12",
+        "/bin/sh",
+        "-c",
+        "pip install --no-cache-dir --target /var/task/lambda-package -r /var/task/requirements.txt --platform manylinux2014_x86_64 --only-binary=:all: --upgrade",
+    ]
+
+    subprocess.run(docker_cmd, check=True)
 
     # Copy application files
     print("Copying application files...")
     for file in ["server.py", "lambda_handler.py", "context.py", "resources.py"]:
         if os.path.exists(file):
             shutil.copy2(file, "lambda-package/")
-    
+
     # Copy data directory
     if os.path.exists("data"):
         shutil.copytree("data", "lambda-package/data")
